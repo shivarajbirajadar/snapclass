@@ -1,0 +1,18 @@
+#utilities
+numpy
+pandas
+
+#Face recognition models
+scikit-learn
+dlib-bin
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+#database
+supabase
+bcrypt
+
+segno # generates image from url
+pillow # image preprocessing
+
+streamlit # frontend library
