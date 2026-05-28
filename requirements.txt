@@ -1,3 +1,4 @@
+streamlit # frontend library
 #utilities
 numpy
 pandas
@@ -15,4 +16,8 @@ bcrypt
 segno # generates image from url
 pillow # image preprocessing
 
-streamlit # frontend library
+
+
+#these are libraries used for voice recognition
+librosa
+resemblyzer
